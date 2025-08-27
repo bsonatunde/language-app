@@ -1,0 +1,17 @@
+{
+  "name": "learningapp",
+  "version": "1.0.0",
+  "description": "This project is a cross-platform language speaker app. The frontend (React Native with Expo) lets users select a language and sends text to a backend (Node.js/Express), which uses Google Cloud Text-to-Speech to generate audio in the selected language.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}
